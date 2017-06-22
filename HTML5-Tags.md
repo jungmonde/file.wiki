@@ -13,8 +13,13 @@
 * script
 
 ### 3. 시맨틱 요소태그
-* block
-* inline
+* header 페이지의 헤드 영역
+* footer 페이지의 하단 영억
+* nav 페이지의 네비게이션(메뉴)영역
+* section 페이지 내용
+* article 섹션과 유사. 글 또는 어떠한 내용 출력
+* aside	부가내용
+
 
 ### 4. 제목글자태그
 * h1...h6
